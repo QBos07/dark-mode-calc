@@ -47,7 +47,7 @@ typedef uint32_t ubc_cdr_t;
 typedef uint32_t ubc_camr_t;
 
 // specifies the address
-typedef void *ubc_car_t;
+typedef volatile void *ubc_car_t;
 
 typedef regstruct {
   unsigned : 18;
